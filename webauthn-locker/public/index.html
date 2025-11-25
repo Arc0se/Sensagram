@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Locker - WebAuthn Demo</title>
+</head>
+<body>
+<h1>Locker - WebAuthn Demo (Step 1)</h1>
+
+
+<label>Username: <input id="username" value="alice" /></label>
+<button id="btnRegister">Register passkey</button>
+<button id="btnLogin">Login with passkey</button>
+
+
+<pre id="output"></pre>
+
+
+<!-- simplewebauthn/browser UMD bundle (via jsDelivr) -->
+ 
+<script src="/vendor/simplewebauthn/index.umd.min.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
